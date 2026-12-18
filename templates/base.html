@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset = "UTF-8">
+        <title>Sistema de finanzas personales</title>
+    </head>
+    <body>
+        <header>
+            <h1>Sistema de finanzas personales</h1>
+            <nav>
+                <a href = "/"> Inicio</a>
+                <a href = "/calendario" > Calendario</a>
+                <a href = '/cuentas' >Cuentas</a>
+                <a href = '/pendientes' >Pendientes</a>
+                <a href = '/reportes'> Reportes </a>
+                <a href ="/transacciones" >Transacciones</a>
+            </nav>
+        </header>
+        <main>
+            {% block content %}
+            {% endblock %}   
+        </main>
+    </body>
+</html>
